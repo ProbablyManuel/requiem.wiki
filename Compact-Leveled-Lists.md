@@ -1,5 +1,3 @@
-Compact Leveled Lists allow you to define leveled items and characters with fine-tuned spawn chances for different entries without tedious boilerplate. This feature only works for leveled lists that are supposed to spawn at most one item.
-
 Leveled Items and Characters are used in Requiem to randomize loot and encounters. The likeliness of spawns can be controlled by adding a specific entry multiple times to a list. However, if you want to achieve a more fine-grained control over spawn ratios, this can quickly become tedious copy&paste work. And tweaking the numbers later is also a time-consuming and boring task.
 
 Requiem alleviates this feature by introducing compact leveled lists which avoid all the boilerplate for leveled lists that spawn exactly one item. (You can still use a non-zero non-chance in leveled items if you want.)
