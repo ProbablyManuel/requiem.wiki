@@ -3,7 +3,7 @@ You can add REQ-Tags to the description of your plugin to unlock advanced moddin
 The available features are:
 
 * [[ActorVariations]] - take a template actor and combine them with multiple visual templates to increase the variation among encounters
-* [[Tempered Lists]] - create Leveled Lists containing tempered items
+* [[Tempered Items]] - create Leveled Lists containing tempered items
 * [[Compact Leveled Lists]] - simplified management of spawn ratios for Leveled Lists which spawn one item
 
 To make use of these features in your mod, you need to add some metadata for the Reqtificator to your plugin's description like this:
