@@ -1,0 +1,93 @@
+Each and every record added by Requiem should have the prefix `REQ_`. Records that are used or distributed by the Reqtificator should have the prefix `RFTI_` instead.
+
+Special Prefixes (all records)
+==============================
+
+| Record description | EditorID | Examples |
+| --- | --- | --- |
+| records used solely for maintaining backwards compatibility, will be deleted in next breaking release | REQ\_DEPRECATED | RFTI\_DEPRECATED\_AlreadyReqtified |
+| records used solely for maintaining backwards compatibility, still in use and may not be deleted | REQ\_LEGACY | REQ\_LEGACY\_MageArmor50 |
+| vanilla records that are completely unused in requiem | REQ\_NULL | REQ\_NULL\_AgileDefender40 |
+
+Ingestible (ALCH records)
+=========================
+
+| Record description | EditorID | Examples |
+| --- | --- | --- |
+| drink | REQ\_Drink\_\<name\> | REQ\_Drink\_Ale |
+| food | REQ\_Food\_\<name\> | REQ\_Food\_CookedMeat |
+| poison | REQ\_Poison\_\<effect\>[\<tier\>] | REQ\_Poison\_DamageHealth01 |
+| potion | REQ\_Potion\_\<effect\>[\<tier\>] | REQ\_Potion\_RestoreHealth01 |
+
+Armor, Clothing and Jewelry (ARMO records)
+==========================================
+
+| Record description | EditorID | Examples |
+| --- | --- | --- |
+| standard armor or clothing | REQ\_\<type\>\_\<set\>\_\<slot\> | REQ\_Cloth\_Jester\_Head<br />REQ\_Heavy\_Ebony\_Body<br />REQ\_Heavy\_Dragonplate\_Shield<br />REQ\_Light\_Forsworn\_Feet<br />REQ\_Light\_Hide\_Hands |
+| standard jewelry | REQ\_\<slot\>\_\<set\> | REQ\_Circlet\_SilverMoonstone<br />REQ\_Amulet\_AncientNord<br />REQ\_Ring\_Gold |
+| (generic) enchanted version of a standard armor or clothing | REQ\_Ench\_\<type\>\_\<set\>\_\<slot\>\_\<enchantment\>[\<tier\>] | REQ\_Ench\_Heavy\_Ebony\_Body\_Alteration3 |
+| (generic) enchanted version of standard jewelry | REQ\_Ench\_\<slot\>\_\<set\>\_\<enchantment\>[\<tier\>] | REQ\_Ench\_Ring\_Silver\_Illumination |
+| unique variant of a standard armor or clothing | REQ\_Var\_\<type\>\_\<set\>\_\<slot\>\_\<name\> | REQ\_Var\_Cloth\_Jester\_Head\_Cicero<br />REQ\_Var\_Heavy\_Ebony\_Body\_Irileth<br />REQ\_Var\_Light\_Forsworn\_Feet\_OldGods |
+| unique variant of standard jewelry | REQ\_Var\_\<slot\>\_\<set\>\_\<name\> | REQ\_Var\_Circlet\_SilverMoonstone\_MG04Reward<br />REQ\_Var\_Amulet\_AncientNord\_Saarthal<br />REQ\_Var\_Ring\_Gold\_Asgeir |
+| non-playable version of a standard armor or clothing | REQ\_NP\_\<type\>\_\<set\>\_\<slot\> | REQ\_NP\_Heavy\_Dragonplate\_Shield<br />REQ\_NP\_Light\_Hide\_Hands |
+| non-playable version of standard jewelry | REQ\_NP\_\<slot\>\_\<set\>\_\<name\> | REQ\_NP\_Amulet\_AmuletOfArticulation |
+| artifact | REQ\_Artifact\_\<name\> | REQ\_Artifact\_AetherialCrown |
+| creature armor or skin | REQ\_Creature\_\<creature\>\_\<name\> | REQ\_Creature\_VampireLord\_Ornament |
+| saddle | REQ\_Saddle\_\<set\> | REQ\_Saddle\_Daedric |
+
+Container (CONT records)
+========================
+
+| Record description | EditorID | Examples |
+| --- | --- | --- |
+| merchant chests, in case of name clashes shop name/owner should be used instead of location | REQ\_VendorChest\_<shop type>\_\<location\> | REQ\_VendorChest\_Apothecary\_Markarth<br />REQ\_VendorChest\_General\_Riften<br />REQ\_VendorChest\_General\_BrandShei |
+
+Actors (NPC\_ records)
+=====================
+
+| Record description | EditorID | Example |
+| --- | --- | --- |
+| template for other bandit records, not functional on its own | REQ\_Bandit\_Template\_\<class\> | REQ\_Bandit\_Template\_AxeShield\_01 |
+| generic bandit, functional on its own | REQ\_Bandit\_Generic\_\<class\> | REQ\_Bandit\_Generic\_1H |
+| bandit with custom AI data to only attack when enemies come too close | REQ\_Bandit\_Aggro<Warn/Attack Distance>\_\<class\> | REQ\_Bandit\_Aggro1024\_Melee |
+| bandit with custom AI data, AI packages and scripts to ambush the player | REQ\_Bandit\_Ambush\_\<class\> | REQ\_Bandit\_Ambush\_Missile |
+| bandit with custom AI packages to guard something | REQ\_Bandit\_Guard\_\<class\> | REQ\_Bandit\_Guard\_2H |
+| bandit with a custom combat override package list | REQ\_Bandit\_HoldPosition\_\<class\>\_\<package\> | REQ\_Bandit\_HoldPosition\_Missile\_CurrentLoc256 |
+| bandit with custom properties for a specific location | REQ\_Bandit\_Loc\_\<location\>\_<use case> | REQ\_Bandit\_Loc\_DaintySload\_1H<br />REQ\_Bandit\_Loc\_ValtheimTowers\_Elsi<br />REQ\_Bandit\_Loc\_WhiteRiverWatch\_Alarm1 |
+| look template for ActorVariants | REQ\_LookTemplate\_<vanilla EditorID> | REQ\_LookTemplate\_EncBandit01MagicArgonianM |
+
+Perks (PERK records)
+====================
+
+Record patterns with a light blue background should not be assigned directly to NPCs in plugins.
+
+| Record description | EditorID | Examples |
+| --- | --- | --- |
+| standard perks that can be picked by leveling up | REQ\_\<skill\>\_\<perk\> | REQ\_Destruction\_FrostMastery |
+| perks that mimic inherent (racial) abilities which cannot be modelled as constant spells | REQ\_Trait\_\<creature\> | REQ\_Trait\_Ghost |
+| perks that provide functionality for abilities that cannot be modelled as magic effects | REQ\_Ability\_\<ability\>\_\<effect\> | REQ\_Ability\_BendTheLawOfFirsts\_AllowTwoEnchantments |
+| perks that provide functionality for potions that cannot be modelled as magic effects | REQ\_Alch\_\<potion\>\_\<effect\> |     |
+| perks that provide functionality for enchantments that cannot be modelled as magic effects | REQ\_Ench\_\<ench\>\_\<effect\> | REQ\_Ench\_Soulreaping\_ReducedHealing |
+| perks that provide functionality for food that cannot be modelled as magic effects | REQ\_Food\_\<food\>\_\<effect\> |     |
+| perks that provide functionality for powers that cannot be modelled as magic effects | REQ\_Power\_\<power\>\_\<effect\> | REQ\_Power\_OrcBerserk\_DamageBonuses |
+| perks that provide functionality for scrolls that cannot be modelled as magic effects | REQ\_Scroll\_\<scroll\>\_\<effect\> | REQ\_Scroll\_SoulGemEvocation\_NoXPGain |
+| perks that provide functionality for spells that cannot be modelled as magic effects | REQ\_Spell\_\<spell\>\_\<effect\> | REQ\_Spell\_FeatherFalling\_NoFallingDamage |
+| perks that are attached to the player record | REQ\_Player\_\<feature\> | REQ\_Player\_AllowShouting |
+| perks that are distributed by the Reqtificator to all NPCs and the player | RFTI\_All\_\<feature\> | RFTI\_All\_ActorValueModifier |
+| perks that are distributed by the Reqtificator to all NPCs but not the player | RFTI\_NPC\_\<feature\> |     |
+| perks that are distributed by the Reqtificator to the player | RFTI\_Player\_\<feature\> | RFTI\_Player\_ExperienceAdjustment |
+
+Weapon (WEAP records)
+=====================
+
+| Record description | EditorID | Examples |
+| --- | --- | --- |
+| standard weapon | REQ\_\<set\>\_\<type\> | REQ\_Iron\_Waraxe |
+| standard magic staff | REQ\_Staff\_\<set\>\_\<enchantment\> | REQ\_Staff\_Alteration\_Magelight<br />REQ\_Staff\_Falmer\_LightningBolt |
+| (generic) enchanted version of a standard weapon | REQ\_Ench\_\<set\>\_\<type\>\_\<enchantment\> | REQ\_Ench\_Iron\_Waraxe\_DrainHealth |
+| unique variant of a standard weapon | REQ\_Var\_\<set\>\_\<type\>\_\<name\> | REQ\_Var\_Glass\_Greatsword\_Grimsever |
+| non-playable version of a standard weapon | REQ\_NP\_\<set\>\_\<type\> | REQ\_NP\_Daedric\_Battleaxe |
+| artifact | REQ\_Artifact\_\<type\>\_\<name\> | REQ\_Artifact\_Staff\_Aetherial<br />REQ\_Artifact\_Sword\_Dawnbreaker |
+| non-playable weapon used by a creature | REQ\_Creature\_\<creature\>\_\<type\> | REQ\_Creature\_Giant\_Club |
+| weapon that is none of the above | REQ\_Special\_\<type\> | REQ\_Special\_Pickaxe<br />REQ\_Special\_Staff\_SpiderControlRod |
