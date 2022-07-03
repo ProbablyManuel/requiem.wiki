@@ -18,7 +18,9 @@ Requiem changes some aspects of the base game in fundamental ways. When pairing 
 
 # Changelogs
 
-Changelogs for each Requiem version starting from 2.0.0 can be found in [[Changelogs]]. The changelogs for older versions are contained in their original format as part of the distribution package on NexusMods.
+[Quick link](../../blob/master/components/documentation/src/Changelog.md)
+
+The changelogs for versions before Requiem 2.0.0 are available as separate files in their original format in the same folder. All changelogs are also contained in the distribution package on NexusMods.
 
 # Modding Documentation
 Our [[Modding Documentation]] contains a variety of guides for creating additional content on top of Requiem and leveraging some of the advanced features in Requiem. This material is intended for patch authors and creators of expansions that build upon Requiem.
