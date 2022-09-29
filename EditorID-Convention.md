@@ -83,7 +83,7 @@ Weapon (WEAP records)
 
 | Record description | EditorID | Examples |
 | --- | --- | --- |
-| standard weapon | REQ\_\<set\>\_\<type\> | REQ\_Iron\_Waraxe |
+| standard weapon | REQ\_Weapon\_\<set\>\_\<type\> | REQ\_Iron\_Waraxe |
 | standard magic staff | REQ\_Staff\_\<set\>\_\<enchantment\> | REQ\_Staff\_Alteration\_Magelight<br />REQ\_Staff\_Falmer\_LightningBolt |
 | (generic) enchanted version of a standard weapon | REQ\_Ench\_\<set\>\_\<type\>\_\<enchantment\> | REQ\_Ench\_Iron\_Waraxe\_DrainHealth |
 | unique variant of a standard weapon | REQ\_Var\_\<set\>\_\<type\>\_\<name\> | REQ\_Var\_Glass\_Greatsword\_Grimsever |
