@@ -19,6 +19,16 @@ Ingestible (ALCH records)
 | poison | REQ\_Poison\_\<effect\>[\<tier\>] | REQ\_Poison\_DamageHealth01 |
 | potion | REQ\_Potion\_\<effect\>[\<tier\>] | REQ\_Potion\_RestoreHealth01 |
 
+Ammunition (AMMO records)
+=========================
+
+| Record description | EditorID | Examples |
+| --- | --- | --- |
+| Standard ammo | REQ\_\<type\>\_\<set\> | REQ\_Arrow\_Iron<br /> REQ\_Bolt\_Ebony
+| Enchanted ammo | REQ\_Ench\_\<type\>\_\<set\>\_\<enchantment\> | REQ\_Ench\_Arrow\_Iron\_Fire
+| Non-playable ammo | REQ\_NP\_\<type\>\_\<set\> | REQ\_NP\_Arrow\_Daedric
+| Non-playable ammo used by a creature | REQ\_Creature\_\<type\>\_\<creature\> | REQ\_Creature\_Bolt\_DwarvenSphere
+
 Armor, Clothing and Jewelry (ARMO records)
 ==========================================
 
