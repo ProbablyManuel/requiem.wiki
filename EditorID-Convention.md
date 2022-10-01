@@ -93,11 +93,11 @@ Weapon (WEAP records)
 
 | Record description | EditorID | Examples |
 | --- | --- | --- |
-| standard weapon | REQ\_Weapon\_\<set\>\_\<type\> | REQ\_Iron\_Waraxe |
+| standard weapon | REQ\_Weapon\_\<set\>\_\<type\> | REQ\_Weapon\_Iron\_WarAxe |
+| (generic) enchanted version of a standard weapon | REQ\_Ench\_Weapon\_\<set\>\_\<type\>\_\<enchantment\> | REQ\_Ench\_Weapon\_Iron\_WarAxe\_Fire1 |
+| unique variant of a standard weapon | REQ\_Var\_Weapon\_\<set\>\_\<type\>\_\<name\> | REQ\_Var\_Weapon\_Glass\_Greatsword\_Grimsever |
+| non-playable version of a standard weapon | REQ\_NP\_Weapon\_\<set\>\_\<type\> | REQ\_NP\_Weapon\_Daedric\_Battleaxe |
 | standard magic staff | REQ\_Staff\_\<set\>\_\<enchantment\> | REQ\_Staff\_Alteration\_Magelight<br />REQ\_Staff\_Falmer\_LightningBolt |
-| (generic) enchanted version of a standard weapon | REQ\_Ench\_\<set\>\_\<type\>\_\<enchantment\> | REQ\_Ench\_Iron\_Waraxe\_DrainHealth |
-| unique variant of a standard weapon | REQ\_Var\_\<set\>\_\<type\>\_\<name\> | REQ\_Var\_Glass\_Greatsword\_Grimsever |
-| non-playable version of a standard weapon | REQ\_NP\_\<set\>\_\<type\> | REQ\_NP\_Daedric\_Battleaxe |
 | artifact | REQ\_Artifact\_\<type\>\_\<name\> | REQ\_Artifact\_Staff\_Aetherial<br />REQ\_Artifact\_Sword\_Dawnbreaker |
 | non-playable weapon used by a creature | REQ\_Creature\_\<creature\>\_\<type\> | REQ\_Creature\_Giant\_Club |
 | weapon that is none of the above | REQ\_Special\_\<type\> | REQ\_Special\_Pickaxe<br />REQ\_Special\_Staff\_SpiderControlRod |
