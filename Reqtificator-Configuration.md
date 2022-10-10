@@ -69,19 +69,6 @@ Requiem applies a number of changes to the player record. For compatibility reas
 | `playerRecord.spellsToRemove` | array of formids | \[Flames, Healing\] | spells to remove from the player character |
 | `playerRecord.staminaOffset` | integer | 0   | bonus stamina to add to player (can be negative) |
 
-## Setup-related Warnings
-
-Requiem makes a variety of sanity checks to minimize the probability of faulty installations. Some of these warnings are not always appropriate in the context of third-party extensions. Any non-critical warning the user can choose to ignore can also be suppressed by mods.
-
-| Configuration Key | Data Type | Default Value | Description |
-| --- | --- | --- | --- |
-| `ignoredWarnings.bashedPatchUsed` | boolean | false | disable the warning shown when a Bashed Patch is found in the load order |
-| `ignoredWarnings.bugFixesSksePluginMissing` | boolean | false | disable the warning shown when the Bug Fixes SKSE plugin is not found |
-| `ignoredWarnings.cobbFixesSksePluginMissing` | boolean | false | disable the warning shown when the Cobb Bug Fixes SKSE plugin is not found |
-| `ignoredWarnings.crashFixesSksePluginMissing` | boolean | false | disable the warning shown when the Crash Fixes SKSE plugin is not found |
-| `ignoredWarnings.equippingOverhaulInstalled` | boolean | false | disable the warning shown when the Equipping Overhaul mod is found in the load order |
-| `ignoredWarnings.recommendedModCountExceeded` | boolean | false | disable the warning shown when the load order contains more than 100 mods |
-
 ## Thresholds for Armor-Rating Adjustments
 
 Every armor record that has an armor rating above a type-specific threshold will not have its armor rating adjusted by the Reqtificator. You can change the following settings to adjust the threshold for each item type individually.
