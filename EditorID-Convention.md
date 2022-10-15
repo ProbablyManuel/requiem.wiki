@@ -56,7 +56,7 @@ Constructible objects (COBJ records)
 | items crafted at a staff enchanter | REQ\_Ench\_\<item\> | REQ\_Ench\_Staff\_Alteration\_Magelight |
 | items crafted at a forge | REQ\_Forge_\<item\> | REQ\_Forge\_Amulet\_Gold<br />REQ\_Forge\_Arrow\_Daedric<br />REQ\_Forge\_Bolt\_Silver<br />REQ\_Forge\_Circlet\_CopperMoonstone<br />REQ\_Forge\_Heavy\_Dragonplate\_Body<br />REQ\_Forge\_Light\_Glass\_Body<br />REQ\_Forge\_Ring\_BoneHawk<br />REQ\_Forge\_Special\_WoodcuttersAxe<br />REQ\_Forge\_Staff\_Daedric\_InfernalFlames<br />REQ\_Forge\_Weapon\_Iron\_Sword<br /> |
 | items crafted at a mill | REQ\_Mill\_\<item\> | REQ\_Mill\_Food\_Flour |
-| items crafted at a oven | REQ\_Oven\_Food\_\<item\> | REQ\_Oven\_Food\_DumplingApple |
+| items crafted at a oven | REQ\_Oven\_\<item\> | REQ\_Oven\_Food\_DumplingApple |
 | items crafted or broken down at a tanning rack | REQ\_Rack\_\<item\> | REQ\_Rack\_Hide\_Cow<br />REQ\_Rack\_Light\_Fur\_Body<br />REQ\_Rack\_Potion\_HealingPoultice |
 | items crafted at the Skyforge | REQ\_Skyforge\_\<item\> | REQ\_Skyforge\_Weapon\_NordHero\_Battleaxe |
 | items crafted or broken down at a smelter | REQ\_Smelter\_\<item\> | REQ\_Smelter\_DwarvenScrapMetal<br />REQ\_Smelter\_Light\_Elven\_Body<br />REQ\_Smelter\_OreSilver<br />REQ\_Smelter\_SoulGemBlack<br />REQ\_Smelter\_Throwable\_PowderFire<br />REQ\_Smelter\_Weapon\_Steel\_Warhammer<br /> |
