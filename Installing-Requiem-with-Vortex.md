@@ -15,20 +15,22 @@ In addition to Requiem itself (available at [NexusMods](https://www.nexusmods.co
 
 # Installation Process
 
-1. Go to the downloads tab and install the mod. ![install vortex - download](https://user-images.githubusercontent.com/25909324/176751276-47fbfb4e-515f-479f-8ed2-6eb2f7cfcbaf.png)
-1. Follow the instructions in the installer and choose the options you want to install.
-1. Go to the mods tab and enable Requiem. ![install vortex - activate mod](https://user-images.githubusercontent.com/25909324/176751435-3f09677c-8833-4a80-89fc-cab3dc6b3bec.png)
-1. Go to the plugins tab and ensure that `Requiem.esp` is enabled. ![install vortex - activate plugin](https://user-images.githubusercontent.com/25909324/176752586-318bc612-48a3-4ee8-b7a3-b6677b8310d1.png)
-1. Go to the main dashboard tab and add a new tool. ![install vortex - add executable](https://user-images.githubusercontent.com/25909324/176751567-4b78b83b-d596-4dea-b3f4-5ee752eebdcd.png)
+1. Go to the mods tab and enable Requiem.
+![install vortex - enable mod](https://user-images.githubusercontent.com/25909324/201466161-d9f89baf-66c0-4a02-bff7-47fb90915f72.png)
+1. Go to the main dashboard tab and add a new tool.
+![install vortex - add tool](https://user-images.githubusercontent.com/25909324/201466188-8f189665-7cae-498b-a207-edd3732dfbb2.png)
 1. Create the new tool with these settings:  
 Name: `Reqtificator`  
-Target: `Reqtificator.bat`  
+Target: `<path to the data folder in your skyrim installation>\Reqtificator.bat`  
 Command Line: leave blank  
-Start In: `<path to the data folder in your skyrim installation>`  
-![install vortex - executable config](https://user-images.githubusercontent.com/25909324/176751650-18a3ecf7-e72c-433d-84fa-5da4b06a0206.png)  
-1. Launch the Reqtificator. ![install vortex - run reqtificator](https://user-images.githubusercontent.com/25909324/176751837-7f80bb44-c354-4d36-9083-94e07753e997.png)
-1. Choose the options you want in the Reqtificator's main menu and then start the patch creation. ![install vortex - reqtificator options](https://user-images.githubusercontent.com/25909324/176751889-93f2af51-8dc4-4479-8e96-31bcd69dad44.png)
-1. Go back to the plugins tab and enable the `Requiem for the Indifferent.esp`. ![install vortex - activate patch](https://user-images.githubusercontent.com/25909324/176752297-8d1f48c3-0c6c-4b1c-b121-eff506afdf78.png)
+Start In: leave blank  
+![install vortex - configure tool](https://user-images.githubusercontent.com/25909324/201466236-5a2f0778-6c5f-48a0-b7af-59b644b823ca.png)
+1. Launch the Reqtificator.
+![install vortex - run tool](https://user-images.githubusercontent.com/25909324/201466261-9f5aca40-bd52-46e5-b5b8-4ab0085e2401.png)
+1. Choose the options you want in the Reqtificator's main menu and then start the patch creation.
+![install vortex - run reqtificator](https://user-images.githubusercontent.com/25909324/201466245-3af4e8f3-23e3-4d96-a1fb-d033ef3f977c.png)
+1. Go back to the plugins tab and enable the `Requiem for the Indifferent.esp`.
+![install vortex - enable patch](https://user-images.githubusercontent.com/25909324/201466280-1a9ef244-1a82-40a9-a453-96147ab95f24.png)
 1. Start Skyrim and enjoy Requiem!
 
 The content of the `Requiem for the Indifferent.esp` depends strongly on your load order. You need to recreate this patch by running the Reqtificator again whenever you add, remove, update or reorder any plugins.
