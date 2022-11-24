@@ -69,6 +69,15 @@ Container (CONT records)
 | --- | --- | --- |
 | merchant chests, in case of name clashes shop name/owner should be used instead of location | REQ\_VendorChest\_<shop type>\_\<location\> | REQ\_VendorChest\_Apothecary\_Markarth<br />REQ\_VendorChest\_General\_Riften<br />REQ\_VendorChest\_General\_BrandShei |
 
+Leveled Item (LVLI records)
+========================
+
+| Record description | EditorID | Examples |
+| --- | --- | --- |
+| generic weapons | REQ\_LI\_\<use\>\_Weapon_\<type\> | REQ\_LI\_Loot\_Weapon\_Mace<br />REQ\_LI\_Blacksmith\_Weapon\_Bow<br />REQ\_LI\_Town\_Weapon\_1H |
+| generic armors | REQ\_LI\_\<use\>\_\<type\>\_\<slot\> | REQ\_LI\_Best\_Heavy\_Body<br />REQ\_LI\_Special\_Light\_Hands<br /> |
+| quest rewards | REQ\_LI\_Reward\_Quest\_\<quest\> | REQ\_LI\_Reward\_Quest\_StokingTheFlames |
+
 Actors (NPC\_ records)
 =====================
 
