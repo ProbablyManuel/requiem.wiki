@@ -20,25 +20,48 @@ If you want to experience the Dragonborn content adjusted for Requiem, you are e
 
 # Fishing
 
-Fishing is not integrated.
-
-Despite its innocuous name, this DLC contains a fair amount of new content such as quests, encounters, and items which are not adjusted for Requiem.
+Fishing is compatible since Requiem 5.3.0.
 
 # Rare Curios
 
-Rare Curios is not integrated.
+Rare Curios is compatible since Requiem 5.3.0.
 
-The effects of the new ingredients and ammo are unbalanced for Requiem.
+All new items are removed at this point because without a more prudent integration they add very little value to the game while upsetting the balance.
 
 # Saints & Seducers
 
 Saints & Seducers is not integrated.
 
-This DLC is a medium-sized quest.
+You should either ignore its quest or install a community-made compatibility patch.
 
 # Survival Mode
 
-Survival Mode is not integrated and is outright incompatible with Requiem. You must either disable Survival Mode or install a community-made compatibility patch. Survival Mode will prompt you to enable or disable itself shortly after starting a new game. You can revert that choice at any time in the settings menu.
+Survival Mode is compatible since Requiem 5.3.0.
+
+Food poisoning, advanced diseases, and the initial health and carry weight penalties are disabled in favor of Requiem's existing systems. All other Survival Mode features work as designed. However, Survival Mode has not been rebalanced and should only be enabled at the user's discretion.
 
 # Creation Club
-We do not own any paid DLCs from the Creation Club and therefore cannot assess their compatibility status. You should treat them as you would any other mod.
+
+The following Creation Club DLCs are integrated in an optional patch since Requiem 5.3.0. The vanilla integration quests are fully disabled and the armors are integrated from scratch to fit into Requiem.
+
+* Alternative Armors - Daedric Mail
+* Alternative Armors - Daedric Plate
+* Alternative Armors - Dragon Plate
+* Alternative Armors - Dragonscale
+* Alternative Armors - Dwarven Mail
+* Alternative Armors - Dwarven Plate
+* Alternative Armors - Ebony Plate
+* Alternative Armors - Elven Hunter
+* Alternative Armors - Iron
+* Alternative Armors - Leather
+* Alternative Armors - Orcish Plate
+* Alternative Armors - Orcish Scaled
+* Alternative Armors - Silver
+* Alternative Armors - Stalhrim Fur
+* Alternative Armors - Steel Soldier
+* Netch Leather Armor
+* Redguard Elite Armaments
+* Spell Knight Armor
+* Vigil Enforcer Armor Set
+
+The remaining Creation Club DLCs are not integrated (yet).
