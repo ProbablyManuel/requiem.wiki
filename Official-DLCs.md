@@ -38,7 +38,7 @@ You should either ignore its quest or install a community-made compatibility pat
 
 Survival Mode is compatible since Requiem 5.3.0.
 
-Food poisoning, advanced diseases, and the initial health and carry weight penalties are disabled in favor of Requiem's existing systems. All other Survival Mode features work as designed. However, Survival Mode has not been rebalanced and should only be enabled at the user's discretion.
+Food poisoning, advanced diseases, and the initial health and carry weight penalties are disabled in favor of Requiem's existing systems. All other Survival Mode features work as designed. However, Survival Mode has not been rebalanced and should be enabled at the user's discretion.
 
 # Creation Club
 
@@ -63,5 +63,13 @@ The following Creation Club DLCs are integrated in an optional patch since Requi
 * Redguard Elite Armaments
 * Spell Knight Armor
 * Vigil Enforcer Armor Set
+
+The following Creation Club DLCs are integrated in an optional patch since Requiem 5.4.0. The crossbows are not available as standalone weapons but replace the models of the crossbows added by Requiem.
+* Elite Crossbows
+* Expanded Crossbow Pack
+
+The following Creation Club DLCs are integrated out of the box since Requiem 5.4.0.
+* Horse Armor - Elven
+* Horse Armor - Steel
 
 The remaining Creation Club DLCs are not integrated (yet).
