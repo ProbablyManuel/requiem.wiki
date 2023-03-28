@@ -26,7 +26,7 @@ Fishing is compatible since Requiem 5.3.0.
 
 Rare Curios is compatible since Requiem 5.3.0.
 
-All new items are removed because without a more prudent integration they add very little value to the game while upsetting the balance.
+All new items are removed. This is not a provisional measure to avoid "unbalanced content" but a conscious choice because more (merchant-exclusive) ingredients do not add value to the alchemy system.
 
 # Saints & Seducers
 
