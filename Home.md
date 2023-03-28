@@ -18,7 +18,7 @@ Requiem changes some aspects of the base game in fundamental ways. When pairing 
 
 # Changelogs
 
-[Quick link](../blob/main/components/documentation/src/Changelog.md)
+[[Changelogs]]
 
 The changelogs for versions before Requiem 2.0.0 are available as separate files in their original format in the same folder. All changelogs are also contained in the distribution package on NexusMods.
 
