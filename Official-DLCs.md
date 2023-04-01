@@ -38,7 +38,9 @@ You should either ignore its quest or install a community-made compatibility pat
 
 Survival Mode is compatible since Requiem 5.3.0.
 
-Food poisoning, advanced diseases, and the initial health and carry weight penalties are disabled in favor of Requiem's existing systems. All other Survival Mode features work as designed. However, Survival Mode has not been rebalanced and should be enabled at the user's discretion.
+Food poisoning, advanced diseases, and the initial health and carry weight penalties are disabled in favor of Requiem's existing systems. All other Survival Mode features work as designed. However, Survival Mode has not been specifically integrated because survival features are not part of Requiem.
+
+It is up to each user to decide if they want to enable Survival Mode. Playing without survival features or installing another survival mod are common choices too.
 
 # Creation Club
 
