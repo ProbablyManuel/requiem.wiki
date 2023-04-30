@@ -95,8 +95,6 @@ Actors (NPC\_ records)
 Perks (PERK records)
 ====================
 
-Record patterns with a light blue background should not be assigned directly to NPCs in plugins.
-
 | Record description | EditorID | Examples |
 | --- | --- | --- |
 | standard perks that can be picked by leveling up | REQ\_\<skill\>\_\<perk\> | REQ\_Destruction\_FrostMastery |
@@ -112,6 +110,40 @@ Record patterns with a light blue background should not be assigned directly to 
 | perks that are distributed by the Reqtificator to all NPCs and the player | RFTI\_All\_\<feature\> | RFTI\_All\_ActorValueModifier |
 | perks that are distributed by the Reqtificator to all NPCs but not the player | RFTI\_NPC\_\<feature\> |     |
 | perks that are distributed by the Reqtificator to the player | RFTI\_Player\_\<feature\> | RFTI\_Player\_ExperienceAdjustment |
+
+Spells (SPEL records)
+====================
+
+| Record description | EditorID | Examples |
+| --- | --- | --- |
+| standard spell that is cast by the player or NPCs | REQ\_\<skill\>\<tier\>\_\<name\> | REQ\_Conjuration1\_BoundSword |
+| spell that provides functionality for a standard spell that cannot be modelled as spell effect | REQ\_\<skill\>[\_\<name\>]\_\<effect\> | REQ\_Illusion\_BlackoutEffect |
+| spell that implements a unique material bonus | REQ\_ArmorBonus\_\<type\>\_\<set\> | REQ\_ArmorBonus\_Heavy\_SteelPlate |
+| spell that is applied by a physical attack (bash attack, bull rush, combat hit) | REQ\_Attack\_\<type\>\_\<source\> | REQ\_Attack\_CombatHit\_FalmerPoison |
+| spell that is applied by a shrine | REQ\_Blessing\_\<divine\> | REQ\_Blessing\_Aedra\_Akatosh |
+| spell is applied as a quest reward | REQ\_Boon\_\<boon\> | REQ\_Boon\_AgentOfDibella |
+| spell that is applied by a cloak effect | REQ\_Cloak\_\<source\> | REQ\_Cloak\_FlameCloak |
+| spell that is cast by a creature | REQ\_Creature\_\<creature\>\_\<name\> | REQ\_Creature\_AtronachFlame\_Firebolt |
+| disease | REQ\_Disease\_\<source\>\_\<disease\> | REQ\_Disease\_Attack\_Ataxia |
+| spell that provides functionality for an enchantment that cannot be modelled as spell effect | REQ\_Ench\_\<item\>\_\<effect\> | REQ\_Ench\_Dawnbreaker\_MeridiasMalediction |
+| spell that is applied as equip ability by another magic effect | REQ\_EquipAbility\_\<source\> | REQ\_EquipAbility\_NotchedPickaxe |
+| spell that is applied by a hazard | REQ\_HazardSpell\_\<source\> | REQ\_HazardSpell\_ArcaneResonance | 
+| spell that is applied to the player when hit | REQ\_Impact\_\<effect\> | REQ\_Impact\_1HMagicka |
+| spell that provides functionality for a perk that cannot be modelled as perk entry | REQ\_Perk\_\<skill\>\_\<perk\> | REQ\_Perk\_Alchemy\_AlchemicalIntellect |
+| spell that is applied by a Apply Reanimate Spell perk entry | REQ\_ReanimateSpell\_\<source\> | REQ\_ReanimateSpell\_DarkInfusion |
+| spell that is applied by a creature’s shout | REQ\_Shout\_\<creature\>\_\<name\> | REQ\_Shout\_Centurion\_SteamBreath |
+| spell that is applied by a Dragonborn’s shout | REQ\_Shout\_Thuum\_\<name\>\<tier\> | REQ\_Shout\_Thuum\_AuraWhisper1 |
+| spell that is applied by a Apply Sneaking Spell perk entry  | REQ\_SneakingSpell\_\<spell\> | REQ\_SneakingSpell\_ShadowcloakOfNocturnal |
+| spell that is applied by a standing stone | REQ\_StandingStone\_\<stone\> | REQ\_StandingStone\_Mage |
+| spell that models physical exertion | REQ\_Stress\_\<action\> | REQ\_Stress\_Attacking |
+| ability that represents a creature’s or actor’s inherent traits | REQ\_Trait\_\<trait\> | REQ\_Trait\_Dragon\_FearAura |
+| spell that is applied by a trap | REQ\_Trap\_\<effect\>\<tier\> | REQ\_Trap\_Fireball1 |
+| spell that belongs to vampirism | REQ\_Vampire\_\<spell\> | REQ\_Vampire\_ChampionOfTheNight |
+| spell that belongs to the vampire lord form | REQ\_VampireLord\_\<spell\> | REQ\_VampireLord\_Change |
+| spell that belongs to the werewolf form | REQ\_Werewolf\_\<spell\> | REQ\_Werewolf\_HumanForm |
+| spell that is distributed by the Reqtificator to all NPCs and the player | RFTI\_All\_\<feature\> | RFTI\_All\_BaseAttackSpeed
+| spell that is distributed by the Reqtificator to the player | RFTI\_Player\_\<feature\> | RFTI\_Player\_BagOfHolding |
+| spell that is distributed by the Reqtificator to all NPCs but not the player | RFTI\_NPC\_\<feature\> | RFTI\_NPC\_PersistentSpellRescaling |
 
 Weapon (WEAP records)
 =====================
