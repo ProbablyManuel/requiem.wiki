@@ -83,8 +83,8 @@ Magic Effect (MGEF records)
 
 | Record description | EditorID | Example |
 | --- | --- | --- |
-| magic effect used by a standard spell that is cast by the player or NPCs | REQ\_\<skill\>\<tier\>\_\<spell\>\_\<effect\> | REQ\_Destruction3\_Fireball\_FireDamage |
-| magic effect used by different standard spells | REQ\_\<skill\>X\_\<source\>\_\<effect\> | REQ\_AlterationX\_ImprovedMageArmor\_FortifyArmorRating<br />REQ\_ConjurationX\_RaiseDead\_Disintegrate |
+| magic effect used by a standard spell that is cast by the player or NPCs | REQ\_\<skill\>\<tier\>\_\<spell\>\_\<effect\> | REQ\_Alteration1\_Candlelight\_Light |
+| magic effect used by different standard spells | REQ\_\<skill\>X\_\<source\>\_\<effect\> | REQ\_ConjurationX\_RaiseDead\_Disintegrate<br />REQ\_RestorationX\_Respite\_RestoreStamina |
 | magic effect used by a hidden spell that provides functionality for a standard spell | REQ\_\<skill\>\_\<spell\>\_\<effect\> | REQ\_Conjuration\_SpiritSteed\_Etherealize<br />REQ\_Destruction\_FlameCloak\_FireDamage|
 
 Actors (NPC\_ records)
