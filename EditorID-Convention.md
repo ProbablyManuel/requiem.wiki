@@ -60,7 +60,7 @@ Constructible objects (COBJ records)
 | items crafted or broken down at a tanning rack | REQ\_Rack\_\<item\> | REQ\_Rack\_Hide\_Cow<br />REQ\_Rack\_Light\_Fur\_Body<br />REQ\_Rack\_Potion\_HealingPoultice |
 | items crafted at the Skyforge | REQ\_Skyforge\_\<item\> | REQ\_Skyforge\_Weapon\_NordHero\_Battleaxe |
 | items crafted or broken down at a smelter | REQ\_Smelter\_\<item\> | REQ\_Smelter\_DwarvenScrapMetal<br />REQ\_Smelter\_Light\_Elven\_Body<br />REQ\_Smelter\_OreSilver<br />REQ\_Smelter\_SoulGemBlack<br />REQ\_Smelter\_Throwable\_PowderFire<br />REQ\_Smelter\_Weapon\_Steel\_Warhammer<br /> |
-| armors and weapons tempered | REQ\_Temper\_\<item\> | REQ\_Temper\_Artifact\_AetherialShield<br />REQ\_Temper\_Heavy\_AncientNord\_Body<br />REQ\_Temper\_Light\_Elven\_Body<br />REQ\_Temper\_Special\_Pickaxe<br />REQ\_Temper\_Var\_Light\_Shrouded\_Hands\_Tumblerbane<br />REQ\_Temper\_Weapon\_Wood\_Crossbow<br />
+| armors and weapons tempered | REQ\_Temper\_\<item\> | REQ\_Temper\_Artifact\_AetherialShield<br />REQ\_Temper\_Heavy\_AncientNord\_Body<br />REQ\_Temper\_Light\_Elven\_Body<br />REQ\_Temper\_Special\_Pickaxe<br />REQ\_Temper\_Var\_Light\_Shrouded\_Hands\_Tumblerbane<br />REQ\_Temper\_Weapon\_Wood\_Crossbow |
 
 Container (CONT records)
 ========================
@@ -70,7 +70,7 @@ Container (CONT records)
 | merchant chests, in case of name clashes shop name/owner should be used instead of location | REQ\_VendorChest\_<shop type>\_\<location\> | REQ\_VendorChest\_Apothecary\_Markarth<br />REQ\_VendorChest\_General\_Riften<br />REQ\_VendorChest\_General\_BrandShei |
 
 Leveled Item (LVLI records)
-========================
+===========================
 
 | Record description | EditorID | Examples |
 | --- | --- | --- |
@@ -78,8 +78,17 @@ Leveled Item (LVLI records)
 | generic armors | REQ\_LI\_\<use\>\_\<type\>\_\<slot\> | REQ\_LI\_Best\_Heavy\_Body<br />REQ\_LI\_Special\_Light\_Hands<br /> |
 | quest rewards | REQ\_LI\_Reward\_Quest\_\<quest\> | REQ\_LI\_Reward\_Quest\_StokingTheFlames |
 
+Magic Effect (MGEF records)
+===========================
+
+| Record description | EditorID | Example |
+| --- | --- | --- |
+| magic effect used by a standard spell that is cast by the player or NPCs | REQ\_\<skill\>\<tier\>\_\<spell\>\_\<effect\> | REQ\_Destruction3\_Fireball\_FireDamage |
+| magic effect used by different standard spells | REQ\_\<skill\>X\_\<source\>\_\<effect\> | REQ\_AlterationX\_ImprovedMageArmor\_FortifyArmorRating<br />REQ\_ConjurationX\_RaiseDead\_Disintegrate |
+| magic effect used by a hidden spell that provides functionality for a standard spell | REQ\_\<skill\>\_\<spell\>\_\<effect\> | REQ\_Conjuration\_SpiritSteed\_Etherealize<br />REQ\_Destruction\_FlameCloak\_FireDamage|
+
 Actors (NPC\_ records)
-=====================
+======================
 
 | Record description | EditorID | Example |
 | --- | --- | --- |
@@ -112,12 +121,12 @@ Perks (PERK records)
 | perks that are distributed by the Reqtificator to the player | RFTI\_Player\_\<feature\> | RFTI\_Player\_ExperienceAdjustment |
 
 Spells (SPEL records)
-====================
+=====================
 
 | Record description | EditorID | Examples |
 | --- | --- | --- |
 | standard spell that is cast by the player or NPCs | REQ\_\<skill\>\<tier\>\_\<name\> | REQ\_Conjuration1\_BoundSword |
-| spell that provides functionality for a standard spell that cannot be modelled as spell effect | REQ\_\<skill\>[\_\<name\>]\_\<effect\> | REQ\_Illusion\_BlackoutEffect |
+| hidden spell that provides functionality for a standard spell | REQ\_\<skill\>[\_\<name\>]\_\<effect\> | REQ\_Illusion\_BlackoutEffect |
 | spell that implements a unique material bonus | REQ\_ArmorBonus\_\<type\>\_\<set\> | REQ\_ArmorBonus\_Heavy\_SteelPlate |
 | spell that is applied by a physical attack (bash attack, bull rush, combat hit) | REQ\_Attack\_\<type\>\_\<source\> | REQ\_Attack\_CombatHit\_FalmerPoison |
 | spell that is applied by a shrine | REQ\_Blessing\_\<divine\> | REQ\_Blessing\_Aedra\_Akatosh |
@@ -125,7 +134,7 @@ Spells (SPEL records)
 | spell that is applied by a cloak effect | REQ\_Cloak\_\<source\> | REQ\_Cloak\_FlameCloak |
 | spell that is cast by a creature | REQ\_Creature\_\<creature\>\_\<name\> | REQ\_Creature\_AtronachFlame\_Firebolt |
 | disease | REQ\_Disease\_\<source\>\_\<disease\> | REQ\_Disease\_Attack\_Ataxia |
-| spell that provides functionality for an enchantment that cannot be modelled as spell effect | REQ\_Ench\_\<item\>\_\<effect\> | REQ\_Ench\_Dawnbreaker\_MeridiasMalediction |
+| spell that provides functionality for an enchantment | REQ\_Ench\_\<item\>\_\<effect\> | REQ\_Ench\_Dawnbreaker\_MeridiasMalediction |
 | spell that is applied as equip ability by another magic effect | REQ\_EquipAbility\_\<source\> | REQ\_EquipAbility\_NotchedPickaxe |
 | spell that is applied by a hazard | REQ\_HazardSpell\_\<source\> | REQ\_HazardSpell\_ArcaneResonance | 
 | spell that is applied to the player when hit | REQ\_Impact\_\<effect\> | REQ\_Impact\_1HMagicka |
