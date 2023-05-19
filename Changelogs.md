@@ -1,3 +1,214 @@
+Requiem 5.4.2 - "Towers and Shadows" Bugfix Pack #2
+===================================================
+
+Tweaks
+------
+
+* Quarterstaff Focus increases armor penetration by 12% per rank (was 8%).
+* Strength of lockpicking enchantments is doubled.
+* Dispelling active magic effects with Spellbreaking has a 10 second cooldown.
+* Power attack stamina cost is increased by 25% of the weapon's weight to compensate for the previous removal of weapon weight from the Mass Effect.
+* Alchemists sell potions of fortify health/magicka/stamina and fortify health/magicka/stamina regeneration.
+* Quicksilver weapons have the same damage as Dwarven weapons.
+* Stalhrim armors and weapons require steel as secondary component.
+* Transmute Corpus can kill targets with more than 1200 health.
+* Telekinetic Execution can kill Dwarven Centurions.
+* Transcendence has a finite duration.
+* Dispelling Candlelight costs no magicka.
+* Illumination lasts for 5 minutes (was 10).
+* Updated to Even Better Quest Objectives 1.9.2.
+* Magic effects used by standard spells have improved names and EditorIDs.
+* Spells have improved EditorIDs.
+* Notes have improved EditorIDs.
+* Ammo projectiles have improved EditorIDs.
+* Potions and poison do not have a redundant 0 in their EditorID.
+
+Bug Fixes
+---------
+
+* A New Order does not fail to start if too many locations have been cleared. (This is an old Skyrim bug and was not caused by Requiem.)
+* Essential and protected NPCs are excluded from the yield system to work around an engine limitation that could automatically restore them to full health.
+* Ancient Knowledge grants enough XP to reach Smithing skill 14 to work around an engine limitation that disables tempering with Smithing below 14.
+* Cold effects modify lockpick durability instead of lockpicking expertise. This fix is not retroactive unless you disable Survival Mode _before_ updating.
+* Treasure Hunter does not require Sophisticated Lockpicking.
+* Khajiit caravans, Enthir and Mallus still sell their normal wares after they become fences.
+* Dispel Soul Gems works are advertised.
+* Mage Armor on Self (Rank V) increases armor rating by the intended amount.
+* Spectral Arrow is irresistible.
+* Dispel on Target does not dispel active magic effects from the caster.
+* Absorb spells grant XP.
+* Transmute Muscles grants XP.
+* Dunmer receive 3% more Alteration, Evasion, Illusion, and Sneak XP instead of Destruction and One-Handed a second time.
+* Horse saddles provide the expected armor rating.
+* Health bar of werewolves correctly updates when they lose health.
+* Invisible foxes in Labyrinthian are restored as skeletons.
+* The hood of skeleton mages does not stretch upon death.
+* The original template structure of random dragon priests is restored due to unexpected interactions with other mods.
+* Ore veins in Redbelly Mine and Northwind Mine are reverted to their original type. The ore sample from the related quest is updated accordingly.
+* Spriggans drop both Taproot and Spriggan Sap at the same time.
+* Silver battleaxe, dagger, mace, quarterstaff, shortsword, war axe, and warhammer can be crafted.
+* Akaviri-styled weapons can be crafted at the Atronach Forge.
+* NPCs who spawn with tempered armors have the tempering bonuses recalculated on every cell load to account for outfit changes.
+* Agent of Dibella only affects people.
+* Elemental silver arrows use the correct model.
+* Various typos in magic effect descriptions are fixed.
+* Elsi the Spiker has Quarterstaff Focus instead Warhammer Focus.
+* Stalhrim bow and arrow have proper stats.
+* Quicksilver quarterstaff and shortsword are sold by blacksmiths.
+* Forsworn and hagravens have a chance to drop black soul gems regardless of the player's level.
+* Ranged Combat Training and Marksman's Focus do not reference weight penalty reduction (no such feature exists anymore).
+* Arcane Ward spells do not reference spell reflection (no such feature exists).
+* Dark Vision can be cast with one hand.
+* Damage from firewalls on the ground is applied each second.
+* Mistress of the Dark can be resisted.
+* Duration of Sunfire Cloak is increased by Restoration perks.
+* Dualcasting Detect Aura outside increases duration.
+* Dualcasting Featherfalling increases duration.
+* Imperial Luck is properly disabled.
+* Trainers are correctly labelled (Common, Expert, Master).
+* Dualcasting Arcane Resonance increases duration instead of magnitude because this actually works.
+* Cremation does not affect dragons.
+* General Tullius' Sword states the correct magnitude.
+* Hidden Illusion spells cannot be absorbed.
+* Description of Mark & Recall is rephrased to make its behavior clearer.
+* Description of Fireshock and Iceshock is rephrased to clarify the spell applies instantaneously without firing a projectile.
+* Description of Soulreaping is rephrased to clarify that the enchantment only works when wielded by a denizen of the Soul Cairn.
+* Leadership fortifies Illusion instead of Conjuration twice.
+* Hibernation Spray can be resisted.
+* Dremora can be disarmed by the voice.
+* Bandits are neutral towards prey.
+* Forsworn are friendly towards chickens.
+* Charmed Necklace has a less immersive but correctly spelled description.
+* Dagger Focus I states the correct sneak attack bonus.
+* Mistress of the Dark and Shadow Simulacrum do not increase health and Illusion of nearby summons.
+* Inoperative Stamina Drain Reset is removed from the MCM.
+* Rapidly activating shrines does not grant the blessing multiple times.
+* Perfected Art has no effect when wearing heavy armor.
+* Pickpocket and Sneak perks that have no effect when wearing heavy armor include heavy shields.
+* Power attack stamina cost penalty when wearing heavy armor without Combat Training includes heavy shields.
+* Sanguine's Rose has no effect when holding a shield.
+* Nightingale Sentinels drop ectoplasm instead of arrows.
+* Froki's Bow has proper stats.
+* Firiniel's End has proper stats.
+* A leveled list related to bandits does not unexpectedly spawn Nordic arrows.
+* Destruction Mastery perks only affect Destruction spells.
+* Dremora Warlocks do not known Summon Dremora Archer because they cannot cast the spell.
+* Summon Skeletal Hero can be selected when taking Apprentice Conjuration.
+* Summon Spectral Warrior can be selected when taking Adept Conjuration.
+* Leftover faction edit from Minor Arcana to Valdr is removed.
+* Leftover navmesh edit from Minor Arcana in Volunruud is removed.
+* The easter egg in Helgen has the correct inventory model.
+* All notes have no weight and price.
+* All notes use a handwritten font.
+* Disarm shout of dragons can be resisted.
+* Pickpocketing Brand-Shei during A Chance Arrangement uses the standard pickpocketing formula.
+* The merchant chest in Understone Keep does not block a bed roll.
+* Bolgeir Bearclaw does not carry a duplicate sword.
+* Vigilant Tyranus does not carry a duplicate amulet.
+* Ulfric always carries his shield.
+* Rockjoint reduces damage instead of armor penetration.
+* Vampire armor cannot be sold as clothing.
+* Targe of the Blooded cannot be enchanted.
+* Targe of the Blooded has a more logical description.
+* Aetherial Crown is considered jewelry.
+* Frost breath used by high-level dragons slows the player by the intended amount.
+* Telekinetic Execution cannot kill ghosts and the skeletal dragon.
+* Telekinetic Execution, Teleport Vitals, Phantasmal Killer, and feeding as a vampire cannot kill essential actors if the MCM option to make Essential Actors invincible is enabled.
+* Transmute Corpus can kill unique or essentials actors.
+* Transmute Corpus does not damage immune targets.
+* Summons are immune to Transmute Corpus.
+* Ghosts are immune to Teleport Vitals.
+* Clairvoyance (Rank II) is renamed to Vision of the Tenth Eye because the journal refers to it as such.
+* Several hidden ITMs are cleaned.
+* Level 10 axe-wielding bandits do not have Experienced Blocking because it exceeds both their perk count and Block skill.
+* Level 12 and higher mace-wielding bandits have Powerful Bashes.
+* Soul Trap has no rank.
+* The random encounter where a thief attempts to pick a locked door and is discovered by guards is not tied to the player's level and Thieves Guild membership.
+* Mzulft Storeroom Key unlocks the gate in the Dwarven Storeroom.
+* Keys have no weight and price.
+* Keys have pick up and put down sounds.
+* Keys have proper names.
+* Duplicate key to House Battle-Born is removed.
+* Gallow's Rock Key, Key to Shriekwind Bastion's Safe, and Labyrinthian Chasm Key use a standard model.
+* Armored trolls have the same stamina as unarmored trolls.
+* Frost trolls have correctly flagged power attacks.
+* Spectral draugr have correctly flagged power attacks.
+* Trolls have damage multiplier 1.5 for power attacks (was 1.0).
+* Elder vampires have damage multiplier 2.0 for power attacks (was 2.5 or 1.0).
+* Elder vampires cause stagger with all power attacks.
+* Elder vampires have attack chance 0.2 for attackPowerStartBackward (was 0.1).
+* The Afflicted have damage multiplier 2.0 for power attacks (was 1.5).
+* Bretons and Imperial vampires have stagger 1.0 for attackPowerStartDualWield (was 0).
+* Dunmer, Dunmer vampires, Bosmer vampires, and the Afflicted have strike angle 50 for attackStart (was 35).
+* Bosmer have stagger 1.0 for attackPowerStartForwardLeftHand (was 0.5).
+* Bosmer, Breton vampires, and Bosmer vampires have attack chance 0.2 for attackPowerStartInPlace (was 0.5).
+* Bosmer have stagger 1.0 for attackPowerStart_SprintLeftHand (was 0).
+* Nord vampires have stagger 0.5 and no recovery time for attackPowerStartForwardH2HLeftHand (was 0.2)
+* Argonian vampires have damage multiplier 2 for attackPowerStartForwardH2HRightHand (was 5).
+* Dunmer vampires and the Afflicted have stagger 1.0 for attackPowerStartForwardLeftHand (was 2.0).
+* Imperial vampires have no recovery time for attackPowerStartDualWield.
+* Bosmer vampires have stagger 1.0 for attackPowerStartInPlaceLeftHand, attackPowerStartLeftLeftHand, and attackPowerStartRightLeftHand (was 0.5).
+* Bosmer vampires have strike angle 35 for attackPowerStartLeft (was 50).
+* Astrid has stagger 1.0 for attackPowerStartBackLeftHand (was 0).
+* Astrid has damage multiplier 2.0 and stagger 1.0 for attackPowerStartForwardLeftHand (was 1.0 and 0.0)
+* Astrid, elders, elder vampires, and the Afflicted have damage multiplier 1.5, stagger 1.0, and stamina multiplier 0.5 for attackPowerStartDualWield (was 1.0, 0.0, and 1.0).
+* Astrid, elders, elder vampires, and the Afflicted do not cause stagger with bashes.
+* Astrid, elders, elder vampires, and the Afflicted can make use of power bash perks.
+* Rusty Mace retains its original damage to ensure the associated scene plays out as expected.
+* Draugr do not carry duplicate shields.
+* Kyne's Peace is not affected by Improved Healing.
+* Duplicate loading screen regarding heavy armor is disabled.
+* Enchanted items of Fire Abatement increase fire resistance by 40% (was 45%).
+* The Longhammer cannot be enchanted.
+* Auriel's Bow and Shield are not considered Daedric artifacts.
+* Auriel's Bow and Shield can be sold to merchants who deal in weapons and armors.
+* Giant Clubs are marked as warhammer instead of swords.
+* Nahkriin's Staff has a unique name.
+* Blade of Markarth is renamed to Blade of the Reach.
+* Notched Pickaxe is not a war axe.
+* Talsgar the Wanderer carries a quicksilver crossbow instead of an improved Dawnguard crossbow.
+* Alchemical Intellect does not affect spells that are not supposed to have their magnitude or duration increased.
+* Spells with a constant duration are not affected by perks that increase duration.
+* Duration of Summon Swarm is not increased by Conjuration perks.
+* Duration of Summon Spectral Arrow is not increased by Conjuration perks.
+* Duration of Teleport Vitals is not increased by Conjuration perks.
+* Dualcasting Circle of Protection does not increase magnitude.
+* Price of gourd is not auto-calculated.
+* Wuuthrad displays the correct damage when used by an elf.
+* Spectral summons have the same audio template as spectral draugr.
+* Spectral Warrior has auto-calculated stats.
+* Boethiah's Embrace states the correct magnitude.
+* Magelight is not disabled by Stability.
+* Soulreaping only deals magic damage.
+* The effects of Fortitude are not displayed in the active magic effects menu.
+* Soul gem fragments cannot be sold as gems.
+* Falion and Enthir (prior to becoming a fence) do not have a black soul gem in their merchant inventory because they cannot sell it.
+* Lucan does not deal in black market goods.
+* Restore missing property in QF_DA16_000242AF.
+* Mistress of the Dark has a functional casting animation.
+* Mistress of the Dark is not considered a spirit summon.
+* Magical Absorption is not affected by perks that increase the magnitude of Alteration spells.
+* Elgrim's Elixirs stocks the normal amount of potions and poisons.
+* The Aetherium Forge does not grant Smithing XP.
+* Lunar weapons cannot be disenchanted.
+* Troublesome Papyrus script swapping outfits of Imperial guards is removed.
+* Herbalist's Guide to Skyrim is revised to take the removal of Fortify Enchanting into account.
+* Bonemold Cuirass of the Squire is renamed to Bonemold Cuirass of the Knight to match its armor type.
+* Spriggan Matron has more magicka to account for her much higher spell cost.
+* Spriggan Earth Mother has better stats than the Spriggan Matron.
+* Ammo projectiles have the same name as the ammo.
+* Description of enchanted ammo states the magnitude without appending "points of damage".
+* Silver arrows do not have a special description that points out that they are made of silver.
+* Silver ammo has its weight explicitly defined.
+* Aela does not fire exploding arrows at training dummies.
+* J'zargo's Flame Cloak has the same behavior as a flame cloak except for its twist.
+* NPC-exclusive wards have the correct name.
+* Summon Flaming Familiar can be dualcast.
+* Spells that would not benefit from dualcasting cannot be dualcasted.
+* Secondary magic effects are assigned their respective school of magic.
+* All spells are explicitly set to either increase in magnitude or duration when dualcast.
+
+
 Requiem 5.4.1 - "Towers and Shadows" Bugfix Pack #1
 ===================================================
 
@@ -65,7 +276,7 @@ Tweaks
 * Unique rings are removed from (one-off) fishing junk drops and placed in different locations guarded by an appropriately challenging encounter. The vacant drops are replaced with other interesting items.
 * Ring of the Khajiit increases movement speed by 15% while sneaking (was 10% at all times).
 * Ring of the Wind increases movement speed by 10% (was 15%).
-* Quarterstaff Focus increases AP by 8% per rank (was 7%).
+* Quarterstaff Focus increases armor penetration by 8% per rank (was 7%).
 * Damage of quarterstaffs is increased by 3 and stagger by 0.15.
 * Weight of battlestaffs is decreased by 5.
 
@@ -452,7 +663,7 @@ Tweaks
 * Mage Armor V has base magnitude 240 (was 0) and reduces all incoming physical damage by 50% (was 98%).
 * Ancestor Guardian reduces all incoming physical damage by 90% (was 98%).
 * Protection from Poison has base magnitude 15 (was 20) and cost 200 (was 150).
-* Transmute Muscles has base magnitude 30 (was 20), but dual casting doesn't affect magnitude. This was the only spell in the game that scaled both in magnitude and duration when dual cast.
+* Transmute Muscles has base magnitude 30 (was 20), but dualcasting doesn't affect magnitude. This was the only spell in the game that scaled both in magnitude and duration when dualcast.
 * Extra damage of banish enchantments is doubled.
 * Powerful Healing Aura doesn't grant immunity to absorb effects.
 * Healing aura spells don't have a persistent visual effect.
