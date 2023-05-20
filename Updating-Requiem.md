@@ -8,8 +8,8 @@ The new game requirement for Major version upgrades is a hard requirement. Requi
 
 ## Update Instructions
 
-1. Uninstall the old Requiem version from your mod management tool.
-1. Install the new version according to the installation guide and run the Reqtificator again (you don’t need to set up the Reqtificator as executable again).
+1. Install the new Requiem version through your mod manager and overwrite the old version.
+1. Run the Reqtificator again.
 1. Start Skyrim. Savegames will update themselves after loading.
 
 Do not apply any additional clean-up procedures when updating Requiem. In particular Requiem does not require or support a “clean save” when updating. Also, the Reqtificator generates some additional files to ensure consistency in your savegames when you recreate the patch later.
