@@ -1,3 +1,79 @@
+Requiem 5.4.3 - "Towers and Shadows" Bugfix Pack #3
+===================================================
+
+New Features
+------------
+
+* The GOG release is supported.
+
+Tweaks
+------
+
+* Angarvunde and Hillgrund's Tomb have more balanced loot. The stalhrim armors are moved to two more difficult locations instead.
+* Training cost thresholds are at skill 25/50/75 (was unintentionally changed to 50/75/90, used to be 35/65/90). Due to an engine limitation Expert and Master trainers are both labeled "Rigorous" as a result.
+* Crafting arrows and bolts requires firewood again. While many arrows appear to have a metal shaft, this raises serious questions regarding their functionality, and this is inconsistent with bolts which all have wooden shafts (except glass bolts). Therefore, it is more prudent to treat the models as a visual eccentricity and assume all shafts are made of wood.
+* Dwarven Helmet of Arkngthamz does not grant Nightvision.
+* Shock enchantments are consolidated into a single rank that deals triple damage to constructs.
+* Damage of Elemental Fury is increased by 20%.
+* Fire and frost enchantments apply damage spread over a second.
+
+Bug Fixes
+---------
+
+* NPCs added by Requiem have a persistent location. Among other things, this should fix NPCs randomly disappearing until restarting the game.
+* Synchronize with Unofficial Skyrim Special Edition Patch v4.2.9a.
+* Scrambled Bugs is added as a highly recommended mod. Among other things, this fixes the following Requiem bugs:
+    * Poison applied by weapon attacks can be blocked with a shield or ward.
+    * Worn armor weight reduction only applies to the armor you are wearing instead of all similar armors.
+    * Power attacks still deal full damage when stamina is low as a result of the current power attack.
+* Fire/Frost/Shock Mastery affect Destruction spells instead of all other spells.
+* Spells can paralyze again.
+* Calm has non-zero magnitude.
+* Fire breath is always resisted by fire resistance.
+* Arcane Experimentation and Artificer's Insight requires at least three soul gems in your inventory.
+* Creating enchantments through Arcane Experimentation and Artificer's Insight grants XP.
+* Exploding stalhrim arrows can be crafted.
+* Generic arrow leveled lists consistently have a 30% chance to spawn enchanted arrows.
+* Haldyn's Quicksilver Helmet has the correct ground model.
+* Blacksmiths do not sell chaos enchantments.
+* Enchanted chitin shields do not have the armor type in their name.
+* All enchantments are explicitly set to either increase in magnitude or duration.
+* All detrimental magic effects are explicitly set to be resisted in either magnitude or duration.
+* Frost enchantments always slow the player.
+* The speed reduction from frost enchantments depends on the magnitude of the enchantment.
+* Description of Banish Daedra and Turn Undead is rephrased to clarify the additional damage is reduced by magic resistance.
+* The "Script initialization failed" error message mentions the possibility of outdated Requiem addons or patches.
+
+Reqtificator
+------------
+
+* The masterlist is sorted with respect to the load order. Among other things, this fixes an infinite loading screen if the mod "Finding Helgi... and Laelette" is installed.
+* Container ownership data is preserved. Among other things, this fixes a rare error with DynDOLOD.
+* Merged leveled lists are truncated at 255 entries to avoid the "Arithmetic operation resulted in an overflow" error.
+* No HITME records are generated.
+* An explicit error message is displayed when the current working directory is incorrect.
+* The "Too many masters" error message is rephrased to make its implications clearer, and all required masters are written to the log file.
+* The "Could not find Requiem.esp" error message is rephrased to make its cause clearer.
+* A warning is displayed if the following SKSE plugins are missing:
+    * Dual Casting Fix
+    * Scrambled Bugs
+    * Script Effect Archetype Crash Fix (Scrambled Bugs)
+    * Vendor Respawn Fix (Scrambled Bugs)
+* A warning is displayed if the following patches from Scrambled Bugs are disabled:
+    * Perk Entry Points: Apply Multiple Spells
+    * Power Attack Stamina
+    * Soul Gems: Black
+
+Internal Quality Improvements (only relevant for modders)
+---------------------------------------------------------
+
+* Enchantments with multiple effects are refactored to support Scrambled Bugs.
+* Apply spell perk entry points are refactored to take advantage of Scrambled Bugs.
+* Fire enchantments apply lingering damage through tapering.
+* Ring of the Erudite uses common magic effects.
+* Various unused records are nullified.
+
+
 Requiem 5.4.2 - "Towers and Shadows" Bugfix Pack #2
 ===================================================
 
@@ -16,12 +92,7 @@ Tweaks
 * Transcendence has a finite duration.
 * Dispelling Candlelight costs no magicka.
 * Illumination lasts for 5 minutes (was 10).
-* Updated to Even Better Quest Objectives 1.9.2.
-* Magic effects used by standard spells have improved names and EditorIDs.
-* Spells have improved EditorIDs.
-* Notes have improved EditorIDs.
-* Ammo projectiles have improved EditorIDs.
-* Potions and poison do not have a redundant 0 in their EditorID.
+* Synchronize with Even Better Quest Objectives 1.9.2.
 
 Bug Fixes
 ---------
@@ -119,7 +190,6 @@ Bug Fixes
 * Summons are immune to Transmute Corpus.
 * Ghosts are immune to Teleport Vitals.
 * Clairvoyance (Rank II) is renamed to Vision of the Tenth Eye because the journal refers to it as such.
-* Several hidden ITMs are cleaned.
 * Level 10 axe-wielding bandits do not have Experienced Blocking because it exceeds both their perk count and Block skill.
 * Level 12 and higher mace-wielding bandits have Powerful Bashes.
 * Soul Trap has no rank.
@@ -208,6 +278,16 @@ Bug Fixes
 * Secondary magic effects are assigned their respective school of magic.
 * All spells are explicitly set to either increase in magnitude or duration when dualcast.
 
+Internal Quality Improvements (only relevant for modders)
+---------------------------------------------------------
+
+* Magic effects used by standard spells have improved names and EditorIDs.
+* Spells have improved EditorIDs.
+* Notes have improved EditorIDs.
+* Ammo projectiles have improved EditorIDs.
+* Potions and poison do not have a redundant 0 in their EditorID.
+* Several hidden ITMs are cleaned.
+
 
 Requiem 5.4.1 - "Towers and Shadows" Bugfix Pack #1
 ===================================================
@@ -223,7 +303,7 @@ Bug Fixes
 * Helgen horses move at a slower pace so that they arrive in Helgen at the expected point in time.
 * NULL references in the Creation Club patch are resolved.
 * Quicksilver bow and arrow have proper stats.
-* Enchanted variants of quicksilver and skyforge steel arrows can be crafted.
+* Exploding quicksilver and skyforge steel arrows can be crafted.
 * Skyforge steel arrows are correctly named.
 
 
@@ -596,7 +676,7 @@ Bugfixes
 --------
 
 * Armor weight penalty reduction from perks does not reduce damage taken.
-* Updated to Unofficial Skyrim Special Edition Patch v4.2.7. Earlier versions of the Unofficial Patch should remain compatible and the free Creation Club DLCs were not added as a dependency to `Requiem.esp`.
+* Synchronize with Unofficial Skyrim Special Edition Patch v4.2.7. Earlier versions of the Unofficial Patch should remain compatible and the free Creation Club DLCs were not added as a dependency to `Requiem.esp`.
 
 
 Requiem 5.2.1 - "The Gathering Storm" Bugfix Pack #1
@@ -854,7 +934,7 @@ Requiem 5.0.3 - "From the Ashes" Bugfix Pack #3
 Bugfixes
 --------
 
-* Avoid division by zero when disabling the innate running speed penalty. This resolves the camera spinning around very quickly when using the mod True Directional Movement and similar unexpected bugs.
+* Avoid division by zero when disabling the innate running speed penalty. This resolves the camera spinning around very quickly when using the mod "True Directional Movement" and similar unexpected bugs.
 * Examine doesn't stagger wounded dragons.
 
 Installation
