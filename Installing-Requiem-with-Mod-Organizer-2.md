@@ -6,12 +6,19 @@ Requiem makes some significant changes to the game. Some of these changes are ap
 
 In addition to Requiem itself (available at [NexusMods](https://www.nexusmods.com/skyrimspecialedition/mods/60888)), you will need the following dependencies as well:
 
-* Skyrim Special Edition v1.6.640 (Steam release)
+* Skyrim Special Edition v1.6.640 (Steam release) or v1.6.659 (GOG release)
 * [Skyrim Script Extender](http://skse.silverlock.org/)
 * [SkyUI](https://www.nexusmods.com/skyrimspecialedition/mods/12604)
 * [Unofficial Skyrim Special Edition Patch](https://www.nexusmods.com/skyrimspecialedition/mods/266)
-* [SSE Engine Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/17230) (not required, but highly recommended)
-* [Bug Fixes SSE](https://www.nexusmods.com/skyrimspecialedition/mods/33261) (not required, but highly recommended)
+
+Furthermore, the following SKSE plugins are highly recommended. These are important fixes for Skyrim bugs that significantly affect Requiem gameplay.
+
+* [Bug Fixes SSE](https://www.nexusmods.com/skyrimspecialedition/mods/33261)
+* [Dual Casting Fix](https://www.nexusmods.com/skyrimspecialedition/mods/92454)
+* [SSE Engine Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/17230)
+* [Scrambled Bugs](https://www.nexusmods.com/skyrimspecialedition/mods/43532)
+* [Script Effect Archetype Crash Fix (Scrambled Bugs)](https://www.nexusmods.com/skyrimspecialedition/mods/43532)
+* [Vendor Respawn Fix (Scrambled Bugs)](https://www.nexusmods.com/skyrimspecialedition/mods/43532)
 
 # Installation Process
 
