@@ -1,3 +1,76 @@
+Requiem 5.4.5 - "Towers and Shadows" Bugfix Pack #5
+===================================================
+
+Tweaks
+------
+
+* Excessively high lock levels on chests are reduced to account for the increased skill requirements of lockpicking perks. Generally, the following rules apply:
+    * Bandits chests are capped at Novice.
+    * Bandits boss chests are capped at Apprentice.
+    * Draugr chests are capped at Adept.
+    * Draugr boss chests are capped at Expert.
+    * Dwarven chests are capped at Adept.
+    * Dwarven boss chests are capped at Expert.
+* A new book and note are added to provide context for Galmar's dragonplate armor.
+* An official lore book is added to provide context for werewolves' weakness to poison.
+* Training cost thresholds are reverted to skill 35/65/90 because the previous rebalance attempt failed due to engine limitations.
+* Breakdown recipes are standardized to yield half of the item's main component.
+* Most armors and weapons can be broken down at a tanning rack or smelter.
+* Tempering Forsworn weapons requires leather strips.
+* Guards may comment on the armors and weapons added by Requiem.
+* Warmth rating of armors is adjusted based on [Requiem - WACCF CCOR ACE Patches](https://www.nexusmods.com/skyrimspecialedition/mods/31758).
+* Ancient Helmet of the Unburned is restored to its vanilla model. Instead, a new Ancient Helmet of the Unfrozen is added to the world.
+* Wolf armor has a more reasonable price.
+* Generic arrow leveled lists do not spawn enchanted iron or steel arrows.
+* Powerful Charge and Devastating Charge do not cause critical damage.
+* Critical damage of Dragonslayer's Blessing and Valdr's Dagger is doubled.
+
+Bug Fixes
+---------
+
+* Non-power attacks do not break wooden bows.
+* Health bonus in werewolf form is restored.
+* Arrows damage stamina and magicka on hit.
+* Wards block stamina damage on hit and reduce the probability of being staggered.
+* Rune traps are resisted by elemental resistance.
+* Extra shock damage to construct is resisted shock resistance.
+* The hood of randomly spawned skeleton mages does not stretch upon death.
+* The Challenger is a mage.
+* Aicantar has heavy armor casting perks.
+* A rarely used draugr boss template has proper perks.
+* Lock bashing only works with melee weapon attacks.
+* Perfected Art has no effect when the player rather than the target is wearing heavy armor.
+* Polymorph does not affect dead targets.
+* Polymorph affects unique or essentials actors.
+* Weapons enchanted with Turn Undead have the same naming convention as other enchanted items.
+* Imperial Dagger, Mace, and Shortsword can be tempered.
+* Stamina Damage enchantment is not considered a Destruction effect.
+* Stalhrim Light Gauntlets do not receive extra unarmed damage from Combat Training.
+* Tantos have the correct equip sound.
+* Elven Greatsword has the correct Block Bash Impact Data Set.
+* Bonemold, Chitin, and Stalhrim shield have the correct Bash Impact Data Set.
+* A leveled list containing hunter loot is deleveled.
+* Description of Scroll of Soul Gem Evocation ends with a period.
+
+Reqtificator
+------------
+
+* Load order for GOG is automatically located. If both the Steam and GOG release are installed, GOG is preferred by default. This behavior can be overridden by the command line argument `--game=SkyrimSE` or `--game=SkyrimSEGog` respectively.
+* Critical damage is set to the weapon's final base damage to work around rounding errors. This computation cannot be opted out. From now on, it is the responsibility of each perk that uses **Calculate My Critical Hit Chance** to additionally set the desired critical damage through **Calculate My Critical Hit Damage**.
+
+Internal Quality Improvements (only relevant for modders)
+---------------------------------------------------------
+
+* Existing tempering recipes from the Unofficial Patch are preferred over Requiem's where applicable.
+* All shields have the armor type keyword assigned in the plugin.
+* Player impact effects are determined by weapon skill type instead of keywords.
+* Enchanted steel weapons have a proper EditorID.
+* Heavy Falmer armor does not have a redundant "Heavy" in its EditorID.
+* Ingredients do not have the VendorItemAnimalPart keyword.
+* Unused keyword REQ_Ench_RestoreHealthKeyword is deprecated.
+* Several unused leveled lists are deprecated.
+
+
 Requiem 5.4.4 - "Towers and Shadows" Bugfix Pack #4
 ===================================================
 
