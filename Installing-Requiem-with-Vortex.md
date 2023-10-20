@@ -16,7 +16,7 @@ Furthermore, the following SKSE plugins are highly recommended. These are import
 * [Bug Fixes SSE](https://www.nexusmods.com/skyrimspecialedition/mods/33261)
 * [Dual Casting Fix](https://www.nexusmods.com/skyrimspecialedition/mods/92454)
 * [SSE Engine Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/17230)
-* [Scrambled Bugs](https://www.nexusmods.com/skyrimspecialedition/mods/43532) - You need to enable the following patches:
+* [Scrambled Bugs](https://www.nexusmods.com/skyrimspecialedition/mods/43532) - You need to enable the following patches by editing `Data/SKSE/Plugins/ScrambledBugs.log`:
     * Perk Entry Points: Apply Multiple Spells
     * Power Attack Stamina
     * Soul Gems: Black
