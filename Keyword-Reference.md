@@ -25,6 +25,7 @@ These keywords can be attached to individual records to change the Reqtificator'
 
 | Keyword | Applied to | Description |
 | --- | --- | --- |
+| `RFTI_Exclusions_NoArmorTypeKeyword` | armors | no changes to armor type keywords |
 | `RFTI_Exclusions_NoArmorRatingRescale` | armors | no changes to armor rating |
 | `RFTI_Exclusions_NoBowSpeedRescale` | ranged weapons | no changes to attack speed, no tagging as heavy bow/crossbow |
 | `RFTI_Exclusions_NoDamageRescale` | ammunition and weapons | no changes to damage |
