@@ -6,7 +6,7 @@ Requiem makes some significant changes to the game. Some of these changes are ap
 
 In addition to Requiem itself (available at [NexusMods](https://www.nexusmods.com/skyrimspecialedition/mods/60888)), you will need the following dependencies as well:
 
-* Skyrim Special Edition v1.6.1170 (Steam release) or v1.6.659 (GOG release)
+* Skyrim Special Edition v1.6.1170 (Steam release) or v1.6.1179 (GOG release)
 * [Skyrim Script Extender](http://skse.silverlock.org/)
 * [SkyUI](https://www.nexusmods.com/skyrimspecialedition/mods/12604)
 * [Unofficial Skyrim Special Edition Patch](https://www.nexusmods.com/skyrimspecialedition/mods/266)
