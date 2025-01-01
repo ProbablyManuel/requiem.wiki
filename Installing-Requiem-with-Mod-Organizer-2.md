@@ -19,7 +19,6 @@ Furthermore, the following SKSE plugins are highly recommended. These are import
 * [Scrambled Bugs](https://www.nexusmods.com/skyrimspecialedition/mods/43532) - You need to enable the following patches by editing `Data/SKSE/Plugins/ScrambledBugs.json`:
     * Perk Entry Points: Apply Multiple Spells
     * Power Attack Stamina
-    * Soul Gems: Black
 * [Script Effect Archetype Crash Fix (Scrambled Bugs)](https://www.nexusmods.com/skyrimspecialedition/mods/43532)
 * [Vendor Respawn Fix (Scrambled Bugs)](https://www.nexusmods.com/skyrimspecialedition/mods/43532)
 
