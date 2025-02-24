@@ -12,11 +12,9 @@ Acquiring the plots of land in the holds does not require you to solve high-leve
 
 # Dragonborn
 
-The Dragonborn DLC is not (yet) integrated. Most content on Solstheim remains in its original state and is not adjusted for Requiem.
+The Dragonborn DLC is fully integrated since Requiem 6.0.0.
 
-Requiem restricts the encounter with Miraak's cultists that starts the new quest line to occur only in Solstheim. Requiem also fixes a bug that causes randomly generated quests to select locations on Solstheim before visiting Solstheim at least once. Therefore, you should never inadvertently interact with non-integrated content. However, you can choose to visit Solstheim at any time by booking passage on the Northern Maiden in Windhelm as usual.
-
-If you want to experience the Dragonborn content adjusted for Requiem, you are encouraged to install a community-made patch for Dragonborn.
+Miraak's cultists will seek you out to start the new quest line once you have completed the main quest. Alternatively, you can visit Solstheim at any time after talking to the Greybeards to manually start the quest line.
 
 # Fishing
 
