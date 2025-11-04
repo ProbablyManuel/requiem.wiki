@@ -1,5 +1,6 @@
 A collection of guides for Requiem-specific modding features.
 
+* [[Actor Values]]
 * [[ActorVariations]]
 * [[Compact Leveled Lists]]
 * [[EditorID Convention]]
