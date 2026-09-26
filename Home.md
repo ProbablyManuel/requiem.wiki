@@ -1,6 +1,6 @@
 # Installing Requiem
 
-Requiem installation is officially supported with Vortex and Mod Organizer 2. Installing Requiem with other tools or manually is possible, but not supported by us.
+Requiem installation is officially supported with Vortex and Mod Organizer 2. Installing Requiem with other tools or manually is possible, but not supported by us. Linux or macOS is not supported by us.
 * [[Installing Requiem with Mod Organizer 2]]
 * [[Installing Requiem with Vortex]]
 
